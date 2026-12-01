@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180">
+  <rect width="320" height="180" fill="#1b2838"/>
+  <circle cx="160" cy="86" r="48" fill="#66c0f4" stroke="#fff" stroke-width="7"/>
+  <circle cx="160" cy="86" r="17" fill="#1b2838" stroke="#fff" stroke-width="6"/>
+  <path d="M113 64l65 78M95 90l83 52" fill="none" stroke="#fff" stroke-width="11" stroke-linecap="round"/>
+  <text x="160" y="158" fill="#fff" font-family="Arial,sans-serif" font-size="24" font-weight="700" text-anchor="middle">STEAM</text>
+</svg>

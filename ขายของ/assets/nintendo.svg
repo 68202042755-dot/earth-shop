@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180">
+  <rect width="320" height="180" fill="#e60012"/>
+  <rect x="76" y="36" width="168" height="108" rx="54" fill="#fff"/>
+  <rect x="96" y="56" width="60" height="68" rx="30" fill="#e60012"/>
+  <circle cx="126" cy="123" r="8" fill="#fff"/>
+  <rect x="164" y="56" width="60" height="68" rx="30" fill="#fff" stroke="#e60012" stroke-width="5"/>
+  <circle cx="194" cy="67" r="8" fill="#e60012"/>
+  <text x="160" y="167" fill="#fff" font-family="Arial,sans-serif" font-size="15" font-weight="700" text-anchor="middle">Nintendo eShop</text>
+</svg>
