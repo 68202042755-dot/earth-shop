@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="th">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#101510" />
+    <meta name="description" content="ร้านขายบัตรเติมเกมและบริการเกมดิจิทัล" />
+    <title>Earth shoop | Digital game store</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Noto+Sans+Thai:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css?v=4" />
+    <script src="app.js?v=4" defer></script>
+  </head>
+  <body>
+    <div class="announcement"><span class="announcement-dot"></span> เติมเกมง่าย ได้โค้ดไว พร้อมลุยทุกด่าน</div>
+    <header class="site-header">
+      <a class="brand" href="#store" data-page-link="store" aria-label="Earth shoop หน้าร้าน">
+        <span class="brand-mark">E<span>.</span></span>
+        <span class="brand-name">EARTH SHOOP<small>DIGITAL GOODS</small></span>
+      </a>
+      <nav class="main-nav" aria-label="เมนูหลัก">
+        <button class="nav-link is-active" data-page-link="store">สินค้า</button>
+        <button class="nav-link" data-page-link="orders">คำสั่งซื้อ</button>
+      </nav>
+      <div class="header-actions">
+        <button class="admin-link" data-page-link="admin">จัดการร้าน</button>
+        <button class="cart-trigger" id="cart-trigger" aria-label="เปิดตะกร้าสินค้า">
+          <span>ตะกร้า</span><span class="cart-count" id="cart-count">0</span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section id="store-page" class="page is-visible">
+        <section class="hero" aria-labelledby="hero-title">
+          <div class="hero-copy">
+            <p class="eyebrow"><span></span> YOUR NEXT SESSION STARTS HERE</p>
+            <h1 id="hero-title">พร้อมแล้ว<br />ก็ไป <em>ต่อ</em></h1>
+            <p class="hero-description">เติมเกมและซื้อบัตรดิจิทัลที่ใช่ ให้ทุกนาทีในเกมคุ้มกว่าเดิม</p>
+            <a class="hero-cta" href="#catalog">เลือกไอเทม <span aria-hidden="true">↘</span></a>
+            <div class="hero-proof"><span class="proof-stars">★★★★★</span><span>ร้านเกมเมอร์ที่ไว้ใจได้</span><b>●</b><span>ส่งโค้ดรวดเร็ว</span></div>
+          </div>
+          <div class="hero-art" role="img" aria-label="ภาพปกเกมหลายแบบ">
+            <div class="game-collage" aria-hidden="true">
+              <div class="game-cover game-cover-one"><span>FORZA</span><small>HORIZON</small></div>
+              <div class="game-cover game-cover-two"><span>THE LAST</span><small>OF US</small></div>
+              <div class="game-cover game-cover-three"><span>CYBER</span><small>2077</small></div>
+              <div class="game-cover game-cover-four"><span>ASTRO</span><small>BOT</small></div>
+            </div>
+            <div class="art-label"><span>EARTH SHOOP</span><b>PLAY<br />WITHOUT<br />PAUSE</b><small>DIGITAL GAMES / 2026</small></div>
+            <div class="art-sticker">GG<br /><span>WP</span></div>
+            <div class="hero-image-credit">LEVEL UP YOUR LOADOUT</div>
+          </div>
+          <div class="hero-index">01 <span>—</span> 04</div>
+        </section>
+
+        <section class="benefit-strip" aria-label="จุดเด่นร้าน">
+          <div><span class="benefit-number">01</span><p><strong>โค้ดดิจิทัล</strong><small>รับสินค้าออนไลน์</small></p></div>
+          <div><span class="benefit-number">02</span><p><strong>เช็กสต็อกได้</strong><small>เห็นจำนวนก่อนซื้อ</small></p></div>
+          <div><span class="benefit-number">03</span><p><strong>ติดตามออเดอร์</strong><small>ดูรายการย้อนหลังได้</small></p></div>
+          <div class="strip-note">GOOD GAMES.<br /><span>GOOD TIMES.</span></div>
+        </section>
+
+        <section class="catalog-section" id="catalog">
+          <div class="section-heading">
+            <div><p class="eyebrow">PICK YOUR NEXT PLAY</p><h2>เลือกของที่ใช่<span>.</span></h2></div>
+            <p class="section-aside">สินค้าดิจิทัล<br />พร้อมเติมความสนุก</p>
+          </div>
+          <div class="catalog-toolbar">
+            <div class="category-list" id="category-list" aria-label="กรองตามหมวดหมู่"></div>
+            <label class="search-box"><span class="sr-only">ค้นหาสินค้า</span><span aria-hidden="true">⌕</span><input id="search-input" type="search" placeholder="ค้นหาสินค้า..." /></label>
+          </div>
+          <div class="product-grid" id="product-grid" aria-live="polite"></div>
+          <p class="empty-state hidden" id="empty-products">ไม่พบสินค้าที่ค้นหา ลองเปลี่ยนคำค้นหรือหมวดหมู่ดูนะ</p>
+        </section>
+      </section>
+
+      <section id="orders-page" class="page content-page">
+        <div class="page-heading"><div><p class="eyebrow">YOUR EARTH SHOOP</p><h1>คำสั่งซื้อ<span>.</span></h1></div><p>รายการคำสั่งซื้อที่ทำไว้บนอุปกรณ์นี้</p></div>
+        <div id="orders-list" class="orders-list"></div>
+      </section>
+
+      <section id="admin-page" class="page content-page">
+        <div class="page-heading admin-heading"><div><p class="eyebrow">STORE CONTROL / ADMIN</p><h1>จัดการร้าน<span>.</span></h1></div><div class="admin-session"><span class="local-badge"><i></i><span id="admin-username">ผู้ดูแล</span></span><button class="admin-logout" id="admin-logout" type="button">ออกจากระบบ</button></div></div>
+        <div class="admin-stats" id="admin-stats"></div>
+        <section class="admin-panel">
+          <div class="panel-heading"><div><p class="eyebrow">INVENTORY</p><h2>คลังสินค้า</h2></div><button class="button-primary" id="add-product-toggle">+ เพิ่มสินค้า</button></div>
+          <form id="add-product-form" class="add-product-form hidden">
+            <label>ชื่อสินค้า<input name="name" required maxlength="60" placeholder="เช่น Game Pass Ultimate" /></label>
+            <label>หมวดหมู่<select name="category"><option>Game Pass</option><option>บัตรเติมเงิน</option><option>Membership</option></select></label>
+            <label>ราคา (บาท)<input name="price" required type="number" min="1" step="1" /></label>
+            <label>จำนวนสต็อก<input name="stock" required type="number" min="0" step="1" /></label>
+            <label>URL หรือพาธรูป<input name="image" required maxlength="500" placeholder="https://... หรือ assets/xbox.svg" /></label>
+            <button type="submit" class="button-primary">บันทึกสินค้า</button>
+          </form>
+          <div class="table-scroll"><table class="inventory-table"><thead><tr><th>สินค้า</th><th>หมวดหมู่</th><th>ราคา</th><th>คงเหลือ</th><th>สถานะ</th><th>จัดการ</th></tr></thead><tbody id="inventory-body"></tbody></table></div>
+        </section>
+        <section class="admin-panel orders-panel">
+          <div class="panel-heading"><div><p class="eyebrow">LATEST ACTIVITY</p><h2>รายการคำสั่งซื้อ</h2></div><div class="order-tools"><label class="sr-only" for="admin-order-search">ค้นหาออเดอร์</label><input id="admin-order-search" type="search" placeholder="ค้นหาเลขออเดอร์/ชื่อลูกค้า" /><label class="sr-only" for="admin-order-status-filter">กรองสถานะ</label><select id="admin-order-status-filter"><option>ทั้งหมด</option><option>รอตรวจสอบ</option><option>กำลังจัดส่ง</option><option>สำเร็จ</option><option>ยกเลิก</option></select></div></div>
+          <div id="admin-orders" class="admin-orders"></div>
+        </section>
+      </section>
+    </main>
+
+    <footer class="site-footer"><a class="brand footer-brand" href="#store" data-page-link="store"><span class="brand-mark">E<span>.</span></span><span class="brand-name">EARTH SHOOP<small>DIGITAL GOODS</small></span></a><p>PLAY MORE. WAIT LESS.</p><span>DEMO STORE · 2026</span></footer>
+
+    <div class="overlay hidden" id="overlay"></div>
+    <aside class="cart-drawer" id="cart-drawer" aria-label="ตะกร้าสินค้า" aria-hidden="true">
+      <div class="drawer-heading"><div><p class="eyebrow">YOUR LOADOUT</p><h2>ตะกร้าสินค้า<span>.</span></h2></div><button class="icon-button" id="close-cart" aria-label="ปิดตะกร้า">×</button></div>
+      <div class="cart-items" id="cart-items"></div>
+      <div class="cart-summary"><p><span>ยอดรวม</span><strong id="cart-total">฿0</strong></p><button id="checkout-button" class="button-primary checkout-button">ยืนยันคำสั่งซื้อ <span>→</span></button><small>การสั่งซื้อในหน้านี้เป็นเดโม ไม่มีการชำระเงินจริง</small></div>
+    </aside>
+    <dialog id="checkout-dialog" class="checkout-dialog">
+      <form id="checkout-form" method="dialog">
+        <button type="button" class="dialog-close" id="close-checkout" aria-label="ปิด">×</button>
+        <p class="eyebrow">ONE LAST STEP</p><h2>ยืนยันคำสั่งซื้อ<span>.</span></h2>
+        <p class="dialog-copy">กรอกข้อมูลผู้รับสำหรับจัดส่งและบันทึกคำสั่งซื้อเดโม</p>
+        <div class="address-grid">
+          <label>ชื่อผู้รับ<input name="customer" required maxlength="80" autocomplete="name" /></label>
+          <label>เบอร์โทรศัพท์<input name="phone" required maxlength="20" autocomplete="tel" inputmode="tel" placeholder="เช่น 0812345678" /></label>
+          <label>อีเมล<input name="email" required type="email" autocomplete="email" /></label>
+          <label>บ้านเลขที่ / หมู่ / ซอย<input name="address" required maxlength="160" autocomplete="street-address" placeholder="บ้านเลขที่ หมู่บ้าน ซอย ถนน" /></label>
+          <label>ตำบล / แขวง<input name="district" required maxlength="80" autocomplete="address-level3" /></label>
+          <label>อำเภอ / เขต<input name="area" required maxlength="80" autocomplete="address-level2" /></label>
+          <label>จังหวัด<input name="province" required maxlength="80" autocomplete="address-level1" /></label>
+          <label>รหัสไปรษณีย์<input name="postcode" required maxlength="5" minlength="5" inputmode="numeric" pattern="[0-9]{5}" autocomplete="postal-code" /></label>
+          <label class="address-map-field address-map-row"><span>ลิงก์ Google Maps</span><div><input name="mapUrl" type="text" maxlength="500" inputmode="url" placeholder="ไม่บังคับ เช่น maps.app.goo.gl/... หรือ https://maps.google.com/..." /><button type="button" id="use-current-location">ใช้ตำแหน่งปัจจุบัน</button></div><small id="location-status">วางลิงก์แผนที่ได้ หรือกดใช้ตำแหน่งปัจจุบัน</small></label>
+        </div>
+        <div class="dialog-total"><span>ยอดชำระในเดโม</span><strong id="checkout-total">฿0</strong></div>
+        <button class="button-primary" type="submit">สร้างคำสั่งซื้อ <span>→</span></button>
+      </form>
+    </dialog>
+    <dialog id="product-dialog" class="checkout-dialog">
+      <form id="product-form" class="product-form">
+        <button type="button" class="dialog-close" id="close-product-dialog" aria-label="ปิด">×</button>
+        <p class="eyebrow">INVENTORY EDIT</p><h2>แก้ไขสินค้า<span>.</span></h2>
+        <input type="hidden" name="id" />
+        <label>ชื่อสินค้า<input name="name" required maxlength="60" /></label>
+        <label>หมวดหมู่<select name="category"><option>Game Pass</option><option>บัตรเติมเงิน</option><option>Membership</option></select></label>
+        <label>ราคา (บาท)<input name="price" required type="number" min="1" step="1" /></label>
+        <label>จำนวนสต็อก<input name="stock" required type="number" min="0" step="1" /></label>
+        <label>URL หรือพาธรูป<input name="image" required maxlength="500" placeholder="https://... หรือ assets/xbox.svg" /></label>
+        <button class="button-primary" type="submit">บันทึกการแก้ไข <span>→</span></button>
+      </form>
+    </dialog>
+    <dialog id="admin-login-dialog" class="checkout-dialog">
+      <form id="admin-auth-form">
+        <button type="button" class="dialog-close" id="close-admin-auth" aria-label="ปิด">×</button>
+        <p class="eyebrow">EARTH SHOOP / ADMIN</p><h2 id="admin-auth-title">เข้าสู่ระบบ<span>.</span></h2>
+        <p class="dialog-copy" id="admin-auth-description">ลงชื่อเข้าใช้เพื่อจัดการสินค้าและคำสั่งซื้อ</p>
+        <label>ชื่อผู้ใช้<input name="username" required minlength="3" maxlength="40" autocomplete="username" /></label>
+        <label>รหัสผ่าน<input name="password" required minlength="10" maxlength="100" type="password" autocomplete="current-password" /></label>
+        <p class="auth-error hidden" id="admin-auth-error" role="alert"></p>
+        <button class="button-primary" id="admin-auth-submit" type="submit">เข้าสู่ระบบ <span>→</span></button>
+      </form>
+    </dialog>
+    <div class="success-overlay" id="success-overlay" aria-hidden="true">
+      <div class="confetti" id="confetti"></div>
+      <div class="success-card">
+        <div class="success-icon"><span>✓</span></div>
+        <p class="eyebrow">ORDER COMPLETE</p>
+        <h2>สั่งซื้อสำเร็จ<span>.</span></h2>
+        <p id="success-message">กำลังเตรียมออเดอร์ของคุณ</p>
+        <button type="button" class="button-primary" id="success-close">ดูคำสั่งซื้อ <span>→</span></button>
+      </div>
+    </div>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  </body>
+</html>
